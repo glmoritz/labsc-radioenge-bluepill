@@ -6770,6 +6770,10 @@
 		(uuid "522b8893-6c12-4c63-856e-9811862f8714")
 	)
 	(no_connect
+		(at 60.96 152.4)
+		(uuid "59003725-3216-4714-a129-ef8667dd6af2")
+	)
+	(no_connect
 		(at 119.38 53.34)
 		(uuid "591014cc-0660-42f0-8bdf-fa6c0969b70d")
 	)
@@ -6798,6 +6802,10 @@
 		(uuid "6c5c3716-cc88-4b7e-99c7-50382c5a2b0e")
 	)
 	(no_connect
+		(at 229.87 109.22)
+		(uuid "6d5880ec-0ee7-4856-869f-9931f4deb4e6")
+	)
+	(no_connect
 		(at 193.04 52.07)
 		(uuid "73a2b1d2-bf08-4cd0-ae2c-6390892a7eea")
 	)
@@ -6808,6 +6816,10 @@
 	(no_connect
 		(at 193.04 57.15)
 		(uuid "7c51f35e-7023-4c77-b647-b6d9c44e7d2e")
+	)
+	(no_connect
+		(at 60.96 154.94)
+		(uuid "8358b027-cd95-4754-afd1-4f01c2944b40")
 	)
 	(no_connect
 		(at 60.96 139.7)
@@ -6840,6 +6852,18 @@
 	(no_connect
 		(at 233.68 45.72)
 		(uuid "d8ee0fd3-cb94-4d9e-9a5e-1abe7f01e381")
+	)
+	(no_connect
+		(at 60.96 129.54)
+		(uuid "d91982be-0354-4ea4-9312-9e9f35d4d7ab")
+	)
+	(no_connect
+		(at 60.96 162.56)
+		(uuid "da03c278-13a6-46bc-a205-928f3192a45a")
+	)
+	(no_connect
+		(at 229.87 106.68)
+		(uuid "da7644d3-db95-4be5-9586-c76adc9f9d2a")
 	)
 	(no_connect
 		(at 60.96 137.16)
@@ -7062,16 +7086,6 @@
 			(type default)
 		)
 		(uuid "0f3c7fa8-7785-48ce-9c93-5c22d97eeba1")
-	)
-	(wire
-		(pts
-			(xy 60.96 162.56) (xy 73.66 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f4f8c2c-21cd-459a-82c6-c8a90ea8b4bb")
 	)
 	(wire
 		(pts
@@ -7372,16 +7386,6 @@
 			(type default)
 		)
 		(uuid "3740c76d-33f7-4c17-a1c6-5a9feddfd625")
-	)
-	(wire
-		(pts
-			(xy 60.96 152.4) (xy 73.66 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37a06e5d-27fb-49e8-b588-d27670602370")
 	)
 	(wire
 		(pts
@@ -7712,16 +7716,6 @@
 			(type default)
 		)
 		(uuid "5bf7993d-3077-4ea9-b267-1a293b299ee1")
-	)
-	(wire
-		(pts
-			(xy 60.96 154.94) (xy 73.66 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5eb66d16-9cb1-47bf-98df-43018dd9acb3")
 	)
 	(wire
 		(pts
@@ -9015,16 +9009,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 129.54) (xy 73.66 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d79c745d-b354-4a01-b522-81adb0db619e")
-	)
-	(wire
-		(pts
 			(xy 213.36 138.43) (xy 213.36 140.97)
 		)
 		(stroke
@@ -9403,16 +9387,6 @@
 		)
 		(uuid "0dc8dfe5-037a-480b-9b23-5581091028ce")
 	)
-	(label "EXP_C6_SCL"
-		(at 63.5 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "10150c82-f383-45f4-9e3d-02032ac0cc1b")
-	)
 	(label "FTDI_TX"
 		(at 153.67 69.85 0)
 		(effects
@@ -9572,16 +9546,6 @@
 			(justify left bottom)
 		)
 		(uuid "3babe998-a200-4ff4-989b-eafd656bf252")
-	)
-	(label "EXP_C6_TX"
-		(at 63.5 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3c115856-c1f8-406e-b191-3a6f1c09ac45")
 	)
 	(label "LED2"
 		(at 17.78 29.21 0)
@@ -10063,16 +10027,6 @@
 		)
 		(uuid "d836f235-1a7d-4b18-a511-b9a5ac832918")
 	)
-	(label "EXP_C6_SDA"
-		(at 63.5 154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d86bbf69-f1fb-4050-ae95-5a1ee23fb537")
-	)
 	(label "UART_AT_RX"
 		(at 80.01 54.61 0)
 		(effects
@@ -10153,16 +10107,6 @@
 		)
 		(uuid "ee63ba9c-15ac-4934-b75e-2f2977cd72df")
 	)
-	(label "EXP_C6_RX"
-		(at 63.5 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f830046e-bf0c-4d9a-9823-7aabc5b14560")
-	)
 	(label "LR1121_BUSY"
 		(at 16.51 64.77 0)
 		(effects
@@ -10184,7 +10128,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "026828f1-eefc-458f-910e-ecf13dc470ac")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR011"
 			(at 81.28 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10243,7 +10187,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR013")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -10261,7 +10205,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05a06372-f081-4d5f-be6a-9e5d1ca61b64")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR020"
 			(at 91.44 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10320,7 +10264,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR021")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -10418,7 +10362,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08fc6ca2-297d-451a-a689-eac1960c8ccb")
-		(property "Reference" "R7"
+		(property "Reference" "R9"
 			(at 297.18 213.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10479,7 +10423,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R7")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -10586,7 +10530,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ef95d66-de11-45b8-a1d0-0da595f5e03c")
-		(property "Reference" "R2"
+		(property "Reference" "R3"
 			(at 136.398 142.6753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10649,7 +10593,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R2")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -10667,7 +10611,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10e84ad9-8061-4ade-bf23-7a354584b17f")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR034"
 			(at 212.09 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10726,7 +10670,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR035")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -10819,7 +10763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "148cc07c-ebc4-49d1-9d68-6ee79aaa7815")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 141.478 42.3453 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10882,7 +10826,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -10899,7 +10843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16282022-8801-4f32-988d-ef941a16c507")
-		(property "Reference" "D10"
+		(property "Reference" "D9"
 			(at 294.64 36.8299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10962,7 +10906,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "D10")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -11145,7 +11089,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1be5e355-0ea0-4acc-a359-f31778b780d0")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR051"
 			(at 350.52 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -11204,7 +11148,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR052")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -11312,7 +11256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f854abb-6e00-4cfa-9e13-68393fc6ad2c")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR058"
 			(at 360.68 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -11372,7 +11316,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR059")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -11390,7 +11334,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f9d7508-5730-48db-ae6c-94b60fab47b7")
-		(property "Reference" "R14"
+		(property "Reference" "R16"
 			(at 339.598 209.9853 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11453,7 +11397,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R14")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -11471,7 +11415,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2141fbb1-3f6b-40ef-b934-58368ea5691e")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR04"
 			(at 17.78 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -11531,7 +11475,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR066")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -11550,7 +11494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "215c0b97-2383-4581-bdfe-e54106a9de7c")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR046"
 			(at 326.39 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -11609,7 +11553,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR051")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -11627,7 +11571,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "225f6d57-0075-4966-94f6-21ec75fb78ab")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR015"
 			(at 90.17 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11687,7 +11631,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR067")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -11795,7 +11739,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23414807-5760-4a29-a827-287f4ca2a98b")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR048"
 			(at 330.2 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11854,7 +11798,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR047")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -11872,7 +11816,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "239ba5d9-a1e7-472b-9463-5fd60ba27aec")
-		(property "Reference" "C5"
+		(property "Reference" "C3"
 			(at 94.361 84.2553 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11935,7 +11879,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C5")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -11953,7 +11897,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "28916350-3685-4aea-8d5b-17ad028bd857")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 328.93 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12014,7 +11958,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -12280,7 +12224,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a52ec78-a5ba-4c99-b3ec-746fc499e821")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR059"
 			(at 364.49 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12340,7 +12284,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR060")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -12358,7 +12302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c75d75f-834b-4e97-a80e-95385f10a9e8")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR06"
 			(at 44.45 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -12417,7 +12361,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR011")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -12435,7 +12379,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d25f474-72e2-4e4e-a405-7273493501dd")
-		(property "Reference" "C4"
+		(property "Reference" "C1"
 			(at 85.471 84.2553 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12498,7 +12442,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C4")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -12515,7 +12459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30e80020-31ae-40a4-a8c2-dc31dcb7a7d6")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR01"
 			(at 22.86 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -12574,7 +12518,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR03")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -12592,7 +12536,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "316a6a3e-ca1d-4e85-b9e9-f5b5aa427e7a")
-		(property "Reference" "R12"
+		(property "Reference" "R14"
 			(at 328.93 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12653,7 +12597,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R12")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -12750,7 +12694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "359a76b0-4ecd-4690-872b-66eacd46737c")
-		(property "Reference" "J7"
+		(property "Reference" "J4"
 			(at 397.51 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12814,7 +12758,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "J7")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -12832,7 +12776,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38d77ceb-d23c-4445-a314-4d2f1a5159e9")
-		(property "Reference" "R1"
+		(property "Reference" "R2"
 			(at 127.508 142.6753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12895,7 +12839,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -13002,7 +12946,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3cc4d7c8-1ba2-4c14-a1d2-63c7aec4e575")
-		(property "Reference" "J10"
+		(property "Reference" "J5"
 			(at 397.51 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13072,7 +13016,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "J10")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -13090,7 +13034,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d184900-768a-4e79-bff3-027049d97650")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR033"
 			(at 212.09 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -13149,7 +13093,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR034")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -13167,7 +13111,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3daac627-de6b-4d98-864f-d2edee8f68e3")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR027"
 			(at 119.38 84.455 0)
 			(hide yes)
 			(show_name no)
@@ -13226,7 +13170,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR025")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -13355,7 +13299,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40a84bdf-8718-4901-a602-c82b9f5e5e0c")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR024"
 			(at 100.33 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -13414,7 +13358,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR023")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -13507,7 +13451,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4421f547-a1cc-4953-bb25-33247d869aaf")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR037"
 			(at 248.92 43.815 0)
 			(hide yes)
 			(show_name no)
@@ -13566,7 +13510,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR038")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -13583,7 +13527,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44d2a14c-be84-4803-ab4c-9986f1018caa")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR062"
 			(at 378.46 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -13643,7 +13587,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR071")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -13662,7 +13606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45ff808e-5288-4b00-b019-99b104abd0d5")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR053"
 			(at 353.06 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -13721,7 +13665,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR054")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -13739,7 +13683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "473a3bcc-975f-403a-a01a-ec701aabdefe")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR063"
 			(at 378.46 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -13798,7 +13742,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR072")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -13816,7 +13760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4fbdac30-f12a-4416-a485-0312e5a49f1f")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR055"
 			(at 358.14 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -13875,7 +13819,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR056")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -13893,7 +13837,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50df22f0-861c-4f01-aa1c-b00a986042fa")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR07"
 			(at 44.45 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -13952,7 +13896,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR012")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -13971,7 +13915,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51375add-41af-4f3d-82dc-cf5539fd0944")
-		(property "Reference" "R15"
+		(property "Reference" "R17"
 			(at 356.87 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14034,7 +13978,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R15")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -14052,7 +13996,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54887f02-6590-4d16-977e-ba966b2ccb70")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR026"
 			(at 107.95 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -14111,7 +14055,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR08")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -14129,7 +14073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56a74bc3-85fb-4666-a879-508b52ab9f97")
-		(property "Reference" "R8"
+		(property "Reference" "R10"
 			(at 323.088 209.9853 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14192,7 +14136,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R8")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -14210,7 +14154,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b7893b6-df25-4918-8755-679110ec52a7")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR052"
 			(at 350.52 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -14269,7 +14213,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR053")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -14287,7 +14231,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e1b274e-bfd1-4038-a8a1-230415f87725")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR02"
 			(at 22.86 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -14346,7 +14290,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR04")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -14443,7 +14387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ec28c1b-ca1d-4936-9d0d-40a99c07b8aa")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR057"
 			(at 359.41 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -14503,7 +14447,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR058")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -14521,7 +14465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "636eb81b-456d-4ae1-8915-bf9cb90d6bcc")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR061"
 			(at 377.19 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -14580,7 +14524,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR062")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -14598,7 +14542,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6535ed18-622e-4650-8bc5-87710c77661c")
-		(property "Reference" "R17"
+		(property "Reference" "R1"
 			(at 83.82 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14661,7 +14605,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R17")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -14759,7 +14703,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66e755a8-5280-41dd-a162-b3d741103886")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR040"
 			(at 267.335 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -14818,7 +14762,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR041")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -14837,7 +14781,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69e175c6-d846-4940-82b0-e8cef043f96e")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR054"
 			(at 353.06 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -14896,7 +14840,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR055")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -14914,7 +14858,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6aeef48b-a9e9-49d4-abfc-9e73438150d6")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR035"
 			(at 213.36 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14973,7 +14917,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR036")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -14991,7 +14935,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "703c294f-fa43-450f-ad48-ac4d03b3a94a")
-		(property "Reference" "C14"
+		(property "Reference" "C7"
 			(at 258.191 96.9553 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15054,7 +14998,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C14")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -15072,7 +15016,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75576bdb-a9bb-45ba-99a0-6394a8f39398")
-		(property "Reference" "C1"
+		(property "Reference" "C2"
 			(at 93.091 131.2453 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15135,7 +15079,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -15235,7 +15179,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a28a218-3cc8-4aa8-bbf7-b9d1c3f5b38c")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR049"
 			(at 332.74 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -15294,7 +15238,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR048")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -15312,7 +15256,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7bd5e48e-fde1-4413-afff-405aa6cdae4f")
-		(property "Reference" "C3"
+		(property "Reference" "C6"
 			(at 110.871 131.2453 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15375,7 +15319,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C3")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -15469,7 +15413,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8272be07-1932-4541-a4c9-c941085a60c3")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR018"
 			(at 90.17 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -15528,7 +15472,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR02")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -15545,7 +15489,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "828aae7e-e748-4055-b517-31d0fff25fe5")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR038"
 			(at 255.27 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -15604,7 +15548,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR065")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -15622,7 +15566,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "850d41be-5fce-4455-b3de-fb00b3fb0b3f")
-		(property "Reference" "C9"
+		(property "Reference" "C8"
 			(at 270.256 31.5503 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15685,7 +15629,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C9")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -15952,7 +15896,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8c7bfe04-ed2b-4a56-93c1-6e8a7614cfb4")
-		(property "Reference" "R6"
+		(property "Reference" "R7"
 			(at 250.698 46.1553 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16015,7 +15959,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R6")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -16033,7 +15977,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8df6f82d-ca70-46b1-b665-8ae9eb26dcd0")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR028"
 			(at 125.73 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -16092,7 +16036,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR027")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -16231,7 +16175,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92875a21-b0fc-4d5d-99e7-98bcd1c6bd47")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR012"
 			(at 82.55 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -16291,7 +16235,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR018")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -16386,7 +16330,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "935ccff5-2da9-4fc8-aedf-2978fe8ff8e6")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR022"
 			(at 99.06 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -16445,7 +16389,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR06")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -16463,7 +16407,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "993bfa2a-575f-4cb5-94c6-9b7c12cfdc56")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR032"
 			(at 152.4 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -16522,7 +16466,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR031")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -16540,7 +16484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a5e1050-d5b4-42ed-b95d-353374648ded")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR014"
 			(at 80.01 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -16601,7 +16545,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR063")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -16694,7 +16638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bf51438-3c0e-4eca-aa87-075e2c2bde27")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR031"
 			(at 143.51 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -16753,7 +16697,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR030")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -16772,7 +16716,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ccb0d35-48ad-49fc-93f9-ad8a9d60c195")
-		(property "Reference" "R10"
+		(property "Reference" "R12"
 			(at 321.31 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16835,7 +16779,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R10")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -16853,7 +16797,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0430aa8-5f53-4c40-9111-a956e157ddb6")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR039"
 			(at 255.27 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -16912,7 +16856,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR070")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -16930,7 +16874,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a224b1cb-4591-4923-8a67-0ed51f041114")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR044"
 			(at 323.85 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -16989,7 +16933,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR045")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -17006,7 +16950,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a22c8c9a-c302-4878-bf0c-9d50e1c27485")
-		(property "Reference" "R4"
+		(property "Reference" "R5"
 			(at 145.288 142.6753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17069,7 +17013,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -17087,7 +17031,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a37b27a3-e970-4c04-9e8e-30929c60f02e")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR030"
 			(at 139.7 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -17146,7 +17090,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR029")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -17165,7 +17109,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a5b242de-49a4-40bd-995d-c736fa61f60d")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR045"
 			(at 326.39 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -17225,7 +17169,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR050")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -17366,7 +17310,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a71371a7-fcf4-4468-8fbf-11f1f2c99c6d")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR041"
 			(at 267.335 43.815 0)
 			(hide yes)
 			(show_name no)
@@ -17425,7 +17369,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR042")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -17444,7 +17388,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa43fd22-b982-442f-b5d1-6b59367f295e")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR050"
 			(at 332.74 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -17503,7 +17447,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR049")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -17521,7 +17465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad310350-a895-4c10-b06e-e0cfa1196eb4")
-		(property "Reference" "R5"
+		(property "Reference" "R6"
 			(at 154.178 142.6753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17584,7 +17528,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R5")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -17683,7 +17627,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b30da2d2-c3bf-4ae2-8cc5-aedfeba0f2f7")
-		(property "Reference" "C6"
+		(property "Reference" "C5"
 			(at 103.251 84.2553 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17746,7 +17690,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C6")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -17763,7 +17707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4680796-2390-48ed-a8e3-4a357ddb1d5c")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR036"
 			(at 215.9 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -17822,7 +17766,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR037")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -17840,7 +17784,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9c94f85-686e-4d90-88b3-c01b0b95a0a5")
-		(property "Reference" "C16"
+		(property "Reference" "C12"
 			(at 372.491 35.9953 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17903,7 +17847,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C16")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -17921,7 +17865,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbcd7ac1-49c8-4ce7-ba24-75aff7451beb")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR042"
 			(at 298.45 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -17980,7 +17924,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR043")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -17998,7 +17942,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be57102a-9822-45f4-9d85-d760a4365373")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR056"
 			(at 359.41 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -18058,7 +18002,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR057")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -18075,7 +18019,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c070fef8-7139-43d4-8c3a-a2f9fbc73d0b")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR019"
 			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -18134,7 +18078,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR020")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -18152,7 +18096,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c3a370ca-9272-41d7-a712-2cd16d3e5e64")
-		(property "Reference" "R18"
+		(property "Reference" "R8"
 			(at 293.878 46.1553 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18163,7 +18107,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "47"
 			(at 293.878 48.6922 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18215,7 +18159,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R18")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -18325,7 +18269,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8a95303-f581-4263-9aaf-7a1cc9c55fb2")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR029"
 			(at 134.62 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -18384,7 +18328,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR028")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -18403,7 +18347,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d139b699-8019-49ce-a33e-579a470a3914")
-		(property "Reference" "R16"
+		(property "Reference" "R18"
 			(at 356.87 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18466,7 +18410,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R16")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -18582,7 +18526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3454284-eb9a-4dd3-a7a8-db04f2ef14a3")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR08"
 			(at 50.8 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -18642,7 +18586,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR014")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -18739,7 +18683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d62ad657-cc00-4589-9596-2d602272107d")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR021"
 			(at 99.06 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -18799,7 +18743,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR05")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -18818,7 +18762,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d7b051e5-5715-448e-8bac-83ea005df7d2")
-		(property "Reference" "C12"
+		(property "Reference" "C14"
 			(at 381.889 35.9953 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18881,7 +18825,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C12")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -18899,7 +18843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8cd2683-c79f-4efa-a3c4-072b3f0fb66a")
-		(property "Reference" "C13"
+		(property "Reference" "C9"
 			(at 306.451 34.7253 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18962,7 +18906,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C13")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -18981,7 +18925,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d94895d1-3101-4121-99ab-9b8684bfc64a")
-		(property "Reference" "R9"
+		(property "Reference" "R11"
 			(at 321.31 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19044,7 +18988,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R9")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -19062,7 +19006,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "daa343fd-5963-4789-ad94-d3e7c84300c1")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR017"
 			(at 90.17 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -19122,7 +19066,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR01")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -19140,7 +19084,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc91114d-d2e8-4133-9ea5-2f22a53cde1e")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR05"
 			(at 27.94 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -19200,7 +19144,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR064")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -19310,7 +19254,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e12dfdd6-8cc2-47cf-9a28-d6a475dff325")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR060"
 			(at 364.49 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -19369,7 +19313,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR061")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -19387,7 +19331,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e20cda5b-86bd-4ddf-9443-aaad689da84d")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR03"
 			(at 27.94 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -19448,7 +19392,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR069")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -19466,7 +19410,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e93fdeed-d8da-4ca3-afe3-d38103973712")
-		(property "Reference" "C2"
+		(property "Reference" "C4"
 			(at 101.981 131.2453 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19529,7 +19473,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C2")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -19547,7 +19491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed8b8827-81e6-40b2-a9b9-fef84e6f5a59")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR013"
 			(at 82.55 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -19606,7 +19550,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR019")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -19623,7 +19567,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef62ff54-7f26-4f6f-809c-fa56760d913f")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR023"
 			(at 100.33 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -19682,7 +19626,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR022")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -19700,7 +19644,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f013d506-d528-4cf8-bc49-3c65fa863e94")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR016"
 			(at 80.01 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -19760,7 +19704,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR068")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -19778,7 +19722,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f09f23db-442e-4c18-ae70-6a1989357558")
-		(property "Reference" "J5"
+		(property "Reference" "J3"
 			(at 336.55 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19843,7 +19787,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "J5")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -19861,7 +19805,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f390a472-09bc-449a-b399-085007a5cf6c")
-		(property "Reference" "C15"
+		(property "Reference" "C13"
 			(at 381.381 196.0153 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19924,7 +19868,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "C15")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -19942,7 +19886,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f66f4fd9-0159-4e15-b27c-02d84cd557f1")
-		(property "Reference" "J11"
+		(property "Reference" "J6"
 			(at 400.05 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20012,7 +19956,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "J11")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -20030,7 +19974,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f80990d3-1061-4a7a-839a-673502a455b4")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR047"
 			(at 330.2 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -20089,7 +20033,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR046")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -20107,7 +20051,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f82178e1-c513-4d7c-9989-b28368cdeb45")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR043"
 			(at 323.85 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -20166,7 +20110,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR044")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -20183,7 +20127,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f928b6ce-91bc-4484-81fa-b3c317a35058")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR025"
 			(at 107.95 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -20242,7 +20186,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "#PWR07")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -20335,7 +20279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9bb1b20-6098-49c4-9c15-b3db3e9b51a8")
-		(property "Reference" "U10"
+		(property "Reference" "U1"
 			(at 53.34 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20511,7 +20455,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "U10")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -20619,7 +20563,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdb87126-69ea-4e06-a73a-8140aa79a8a3")
-		(property "Reference" "R13"
+		(property "Reference" "R15"
 			(at 332.74 215.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20680,7 +20624,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "R13")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -20698,7 +20642,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ffda74a5-1c64-47e7-8b6c-e57aa138068e")
-		(property "Reference" "J8"
+		(property "Reference" "J7"
 			(at 401.32 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20762,7 +20706,7 @@
 		(instances
 			(project "lora-bluepill-sch"
 				(path "/26a29e7d-96da-45ea-a1f2-4fa41477b465"
-					(reference "J8")
+					(reference "J7")
 					(unit 1)
 				)
 			)
